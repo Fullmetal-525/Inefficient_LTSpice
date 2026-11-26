@@ -5,3 +5,5 @@ build/
 __pycache__/
 *.pyc
 .vscode/
+compile_commands.json
+.cache/
